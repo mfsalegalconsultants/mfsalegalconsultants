@@ -1,5 +1,5 @@
 const CFG = {
-  SUPABASE_URL: "PASTE_URL_HERE",
-  SUPABASE_KEY: "PASTE_KEY_HERE",
+  SUPABASE_URL: "https://tequirwbvnhkgwajpdgi.supabase.co",
+  SUPABASE_KEY: "sb_publishable_Uw6qUiZycaJH3uyjxWNf2g_An7QbX1a",
   WA: "923367851781"
 };
